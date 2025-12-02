@@ -48,4 +48,5 @@ Technical Skills: Gained hands-on experience with tools like Power Query, DAX, a
 Soft Skills: Improved project management, documentation, and presentation of technical work to non-technical audiences.
 Impact and Usage
 This dashboard provides actionable insights for Gilgal Creation, such as identifying top-performing products or predicting demand, potentially increasing efficiency by 20-30% based on simulated scenarios. It's hosted on GitHub for open access—download the .pbix file, connect your data, and explore. For customizations or collaborations, feel free to reach out! 
-OVERVIEW OF THE DASHBOARD -  
+
+OVERVIEW OF THE DASHBOARD -  https://github.com/PavanReddyL-BIT/GILGAL-CREATION-DASHBOARD/blob/main/SNAPSHOT%20OF%20THE%20DASHBOARD.png
